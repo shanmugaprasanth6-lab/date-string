@@ -1,0 +1,9 @@
+
+  Write SQL command to get a substring 'Afternoon' from 'Good Afternoon' and find the length of the final substring. All should be covered in a single SQL command.
+
+    select length(substring('good afternoon',5)) as substringlength
+
+
+Write a SQL command to print future date 7days from today. Also print the day (monday or tuesday like that) of that date.
+
+  select date_add(curdate(),interval 7 day) as DAY,dayname(date_add(curdate(),interval 7 day)) as day_name;
